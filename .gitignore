@@ -1,0 +1,38 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv-cnn/
+venv/
+venv312/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Dataset archives
+*.zip
+
+# PlantVillage dataset
+dataset/PlantVillage/
+dataset/plantvillage/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Google Colab
+Google Collab/
+
+# Documentation lessons learned
+docs/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log

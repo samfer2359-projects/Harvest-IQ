@@ -18,8 +18,9 @@ from flask_sqlalchemy import SQLAlchemy
 app = Flask(__name__)
 
 # Configure the app to use PostgreSQL database
-#app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://your_username:your_password@localhost/your_dbname'
-app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:root@localhost/harvestiq'
+#app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql+psycopg2://postgres:password@localhost/harvestiq'
+
+app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql+psycopg2://postgres:password@localhost/harvestiq'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
  
 
@@ -46,7 +47,7 @@ app.secret_key = os.environ.get('FLASK_SECRET_KEY', secrets.token_hex(16))
 crop_model = joblib.load('crop_recommendation_model.pkl')
 
 # Load the plant disease model (VGG19)
-disease_model = load_model('best_plant_disease_model.h5')
+disease_model = load_model('best_plant_disease_model.keras')
 
 # Directory to save uploaded files
 UPLOAD_FOLDER = 'static'  # Save to static folder for easy access via URL

@@ -1,0 +1,120 @@
+
+========== HARVEST-IQ RANDOM FOREST EVALUATION ==========
+
+DATASET INFORMATION
+
+Total samples: 2200
+Training samples: 1760
+Testing samples: 440
+Number of features: 7
+Number of crop classes: 22
+
+
+ORIGINAL MODEL PERFORMANCE
+
+Original Model Training Accuracy:
+100.00%
+
+Original Model Test Accuracy:
+99.32%
+
+Original Model Cross-Validation Scores:
+[1.         0.99715909 0.98579545 0.98863636 0.99715909]
+
+Original Model Mean CV Accuracy:
+99.38%
+
+Original Model CV Standard Deviation:
+0.55%
+
+
+TUNED MODEL PERFORMANCE
+
+Tuned Model Training Accuracy:
+100.00%
+
+Tuned Model Test Accuracy:
+99.32%
+
+Tuned Model Cross-Validation Accuracy:
+99.55%
+
+Tuned Model Best Parameters:
+{'n_estimators': 200, 'min_samples_split': 5, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 40, 'class_weight': 'balanced_subsample'}
+
+
+MODEL COMPARISON
+
+Original Model Accuracy:
+99.32%
+
+Tuned Model Accuracy:
+99.32%
+
+Accuracy Improvement:
+0.00 percentage points
+
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+       apple       1.00      1.00      1.00        20
+      banana       1.00      1.00      1.00        20
+   blackgram       1.00      0.95      0.97        20
+    chickpea       1.00      1.00      1.00        20
+     coconut       1.00      1.00      1.00        20
+      coffee       1.00      1.00      1.00        20
+      cotton       1.00      1.00      1.00        20
+      grapes       1.00      1.00      1.00        20
+        jute       0.95      1.00      0.98        20
+ kidneybeans       1.00      1.00      1.00        20
+      lentil       1.00      0.95      0.97        20
+       maize       0.95      1.00      0.98        20
+       mango       1.00      1.00      1.00        20
+   mothbeans       0.95      1.00      0.98        20
+    mungbean       1.00      1.00      1.00        20
+   muskmelon       1.00      1.00      1.00        20
+      orange       1.00      1.00      1.00        20
+      papaya       1.00      1.00      1.00        20
+  pigeonpeas       1.00      1.00      1.00        20
+ pomegranate       1.00      1.00      1.00        20
+        rice       1.00      0.95      0.97        20
+  watermelon       1.00      1.00      1.00        20
+
+    accuracy                           0.99       440
+   macro avg       0.99      0.99      0.99       440
+weighted avg       0.99      0.99      0.99       440
+
+
+
+FEATURE IMPORTANCE
+
+    Feature  Importance
+   rainfall    0.232246
+   humidity    0.216387
+          K    0.181291
+          P    0.148348
+          N    0.104918
+temperature    0.063842
+         ph    0.052970
+
+
+EXAMPLE PREDICTION
+
+Input Features:
+[90, 42, 43, 20.5, 82, 6.5, 200]
+
+Recommended Crop:
+rice
+
+
+MODEL SAVING INFORMATION
+
+Model filename:
+crop_recommendation_model.pkl
+
+The tuned model was saved regardless of whether its accuracy
+was higher, equal to, or lower than the original model.
+
+=========================================================

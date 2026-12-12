@@ -11,7 +11,7 @@ Humidity (%): 65
 pH (Soil pH): 6.2
 
 Rainfall (mm): 100
-answer : maize
+answer : coffee
 
 
 N: 90

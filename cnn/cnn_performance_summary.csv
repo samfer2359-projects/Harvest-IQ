@@ -1,0 +1,18 @@
+Metric,Value
+Model,VGG19 Transfer Learning
+Dataset,PlantVillage
+Total Images,20638
+Number of Classes,15
+Training Images,14446
+Validation Images,3096
+Testing Images,3096
+Epochs Completed,9
+Best Training Accuracy (%),91.94
+Best Validation Accuracy (%),92.05
+Test Accuracy (%),91.44
+Macro Precision (%),90.41
+Macro Recall (%),91.13
+Macro F1 Score (%),90.61
+Weighted Precision (%),91.84
+Weighted Recall (%),91.44
+Weighted F1 Score (%),91.51

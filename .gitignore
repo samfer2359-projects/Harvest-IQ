@@ -14,13 +14,27 @@ env/
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
-# Dataset archives
+# Original datasets and archives
 *.zip
+dataset/
+Crop_recommendation.csv
 
-# PlantVillage dataset
-dataset/PlantVillage/
-dataset/plantvillage/
+# Trained ML and DL models
+*.pkl
+*.keras
+*.h5
+
+# Generated CNN CSV files
+cnn/*.csv
+
+# Generated RF CSV files
+rf/*.csv
+
+# Exclude everything in static except website screenshots
+/static/*
+!/static/ui/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -28,11 +42,16 @@ dataset/plantvillage/
 # Google Colab
 Google Collab/
 
-# Documentation lessons learned
+# Private documentation
 docs/
 
 # IDE
 .vscode/
 
-# Temporary files
+# Temporary files and logs
 *.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
